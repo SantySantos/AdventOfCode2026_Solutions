@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Day1", "Day1\Day1.vcxproj", "{5E743F6B-EBEA-4188-B7DD-EF806BA32BCF}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Day2", "Day2\Day2.vcxproj", "{72033DAA-2151-4B84-BA57-4A90647A00C8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Win32 = Debug|Win32
@@ -18,5 +20,13 @@ Global
 		{5E743F6B-EBEA-4188-B7DD-EF806BA32BCF}.Release|Win32.Build.0 = Release|Win32
 		{5E743F6B-EBEA-4188-B7DD-EF806BA32BCF}.Release|x64.ActiveCfg = Release|x64
 		{5E743F6B-EBEA-4188-B7DD-EF806BA32BCF}.Release|x64.Build.0 = Release|x64
+		{72033DAA-2151-4B84-BA57-4A90647A00C8}.Debug|Win32.ActiveCfg = Debug|Win32
+		{72033DAA-2151-4B84-BA57-4A90647A00C8}.Debug|Win32.Build.0 = Debug|Win32
+		{72033DAA-2151-4B84-BA57-4A90647A00C8}.Debug|x64.ActiveCfg = Debug|x64
+		{72033DAA-2151-4B84-BA57-4A90647A00C8}.Debug|x64.Build.0 = Debug|x64
+		{72033DAA-2151-4B84-BA57-4A90647A00C8}.Release|Win32.ActiveCfg = Release|Win32
+		{72033DAA-2151-4B84-BA57-4A90647A00C8}.Release|Win32.Build.0 = Release|Win32
+		{72033DAA-2151-4B84-BA57-4A90647A00C8}.Release|x64.ActiveCfg = Release|x64
+		{72033DAA-2151-4B84-BA57-4A90647A00C8}.Release|x64.Build.0 = Release|x64
 	EndGlobalSection
 EndGlobal
