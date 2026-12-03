@@ -1,11 +1,13 @@
 #include <iostream>
 #include <fstream>
 #include <sstream>
+#include <list>
+#include <math.h>
 
 using namespace std;
 
 
-long long Day2(string waypoints)
+long long Day2_Part1(string waypoints)
 {
     long long distanceTravelled = 0;
 
@@ -52,6 +54,39 @@ long long Day2(string waypoints)
     return distanceTravelled;
 }
 
+
+long long Day2_Part2(string waypoints)
+{
+    long long distanceTravelled = 0;
+    
+    string basicpath = "roygbv";
+
+    int counter = 6;
+    
+    char currentRobotPosition = 'r';
+    char target = 'r';
+
+    while (!waypoints.empty())
+    {
+            size_t location = waypoints.find(target);
+        
+            if (location == string::npos)
+            {
+                counter--;
+                int nextTarget = basicpath.find(currentRobotPosition);
+                target = basicpath[(nextTarget + counter) % basicpath.size()];
+            }
+            else
+            {
+                distanceTravelled+= counter;
+                counter = 6;
+                waypoints.erase(location, 1);
+                currentRobotPosition = target;
+            }
+    }
+        
+    return distanceTravelled;
+}
 int main(int argc, char* argv[])
 {
     
@@ -59,6 +94,7 @@ int main(int argc, char* argv[])
     std::string line;
 
     string waypoints;
+    
     if (!input.is_open())
         cout << "Error opening file" << endl;
 
@@ -68,7 +104,7 @@ int main(int argc, char* argv[])
         waypoints = line;
     }
     
-    long long distance = Day2(waypoints);
+    long long distance = Day2_Part2(waypoints);
 
     cout << distance << endl;
     
